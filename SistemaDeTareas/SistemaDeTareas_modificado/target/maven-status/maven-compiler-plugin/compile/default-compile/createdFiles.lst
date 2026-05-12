@@ -1,0 +1,17 @@
+com\mycompany\sistemadetareas\ListaTareas$Nodo.class
+servlets\svEditarForm.class
+com\mycompany\sistemadetareas\GestionarUsuarios.class
+servlets\svEliminarTarea.class
+servlets\svListarTareas.class
+com\mycompany\sistemadetareas\Tarea.class
+servlets\svEditarTarea.class
+servlets\svLogin.class
+com\mycompany\sistemadetareas\Usuario.class
+servlets\svAgregarTarea.class
+servlets\svAccionesLista.class
+servlets\svLogout.class
+com\mycompany\sistemadetareas\resources\JavaEE8Resource.class
+com\mycompany\sistemadetareas\GestionarTareas.class
+servlets\svRegistrarUsuario.class
+com\mycompany\sistemadetareas\JAXRSConfiguration.class
+com\mycompany\sistemadetareas\ListaTareas.class
